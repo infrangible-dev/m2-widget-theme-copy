@@ -1,0 +1,46 @@
+{
+    "name": "infrangible/m2-widget-theme-copy",
+    "description": "Console command for Magento 2 that copies the widgets of one theme to another theme, for example after switching the store to a new or child theme.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "keywords": [
+        "Magento",
+        "Magento 2",
+        "Adobe Commerce",
+        "Content",
+        "Developer tools",
+        "Widgets",
+        "Theme switch",
+        "copy widgets to theme"
+    ],
+    "homepage": "https://www.infrangible.dev/modules/widget-theme-copy",
+    "authors": [
+        {
+            "name": "Andreas Knollmann",
+            "email": "a.knollmann@seak.dev",
+            "homepage": "https://www.seak.dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "infrangible/m2-core": "~5.0.6",
+        "infrangible/m2-foundation": "~3.0.2",
+        "magento/framework": "~103.0.6",
+        "magento/module-theme": "~101.1.6",
+        "magento/module-widget": "~101.2.6",
+        "symfony/console": "~5.4.0||~6.4.0||~7.4.0"
+    },
+    "autoload": {
+        "files": [
+            "src/registration.php"
+        ],
+        "psr-4": {
+            "Infrangible\\WidgetThemeCopy\\": "src"
+        }
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
+    }
+}
